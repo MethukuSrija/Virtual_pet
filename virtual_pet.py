@@ -1,7 +1,5 @@
 import tkinter as tk
 import random
-# Removed: from tkinter import messagebox # We no longer need this import if messagebox.showinfo is removed
-
 class VirtualPet:
     def __init__(self, master):
         self.master = master
@@ -111,4 +109,5 @@ class VirtualPet:
 if __name__ == "__main__":
     root = tk.Tk()
     pet_game = VirtualPet(root)
+
     root.mainloop()
